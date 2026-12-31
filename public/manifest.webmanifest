@@ -1,0 +1,16 @@
+{
+  "name": "CmdAtlas — 研发与运维命令速查手册",
+  "short_name": "CmdAtlas",
+  "description": "面向前端、后端、测试、运维工程师的常用排查命令速查与 Docker Run 转 Docker Compose 工具。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

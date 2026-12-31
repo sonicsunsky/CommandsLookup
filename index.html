@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CmdAtlas — 前端/后端/测试/运维常用排查命令速查手册 &amp; Docker Compose 转换器</title>
+    <meta
+      name="description"
+      content="面向前端、后端、测试与运维工程师的高频排查命令速查网站。覆盖 Git、NVM/Node/NPM/Yarn/PNPM、MySQL、Redis、Kafka/RabbitMQ、Kibana/K8s、Docker 容器及 Linux 日志、监控、网络、进程端口，支持参数实时替换、安全等级提示、中英文双语与 Docker Run 一键转 Docker Compose。"
+    />
+    <meta
+      name="keywords"
+      content="Linux命令速查,运维排查命令,Git常用命令,Docker转Docker Compose,K8s kubectl命令,Kibana KQL,MySQL排查,Redis命令,Node npm pnpm yarn nvm,开发工具手册,Command Cheatsheet,DevOps Troubleshooting"
+    />
+    <meta name="author" content="CmdAtlas" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0F766E" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="canonical" href="https://sonicsunsky.github.io/CommandsLookup/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://sonicsunsky.github.io/CommandsLookup/?lang=zh" />
+    <link rel="alternate" hreflang="en" href="https://sonicsunsky.github.io/CommandsLookup/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://sonicsunsky.github.io/CommandsLookup/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CmdAtlas" />
+    <meta property="og:title" content="CmdAtlas — 研发与运维常用排查命令速查手册" />
+    <meta
+      property="og:description"
+      content="快速查询 Git、Node/PNPM、MySQL/Redis/MQ、K8s/Kibana、Docker 及 Linux 排查指令，参数拆解一目了然，在线替换变量安全复制，内置 Docker Run 转 Docker Compose 转换器。"
+    />
+    <meta property="og:url" content="https://sonicsunsky.github.io/CommandsLookup/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CmdAtlas — Engineering &amp; DevOps Command Lookup" />
+    <meta
+      name="twitter:description"
+      content="Instant bilingual troubleshooting command reference for Git, Node, MySQL, Redis, MQ, K8s, Kibana, Docker &amp; Linux with a Docker Run to Compose converter."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "CmdAtlas",
+        "alternateName": ["研发与运维命令速查手册", "Engineering Command Lookup"],
+        "url": "https://sonicsunsky.github.io/CommandsLookup/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "inLanguage": ["zh-CN", "en"],
+        "description": "Fast bilingual command lookup and troubleshooting guide for Frontend, Backend, QA, and DevOps engineers covering Git, Node/NPM/Yarn/PNPM, MySQL, Redis, Kafka/RabbitMQ, Kubernetes, Kibana, Docker (with Docker Run to Docker Compose converter), and Linux.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Bilingual Chinese & English command explanations",
+          "Interactive placeholder substitution for safe copy-paste",
+          "Safety risk classification for production servers",
+          "Docker Run CLI to Docker Compose YAML converter",
+          "Role-based filters for Frontend, Backend, QA, and DevOps"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
